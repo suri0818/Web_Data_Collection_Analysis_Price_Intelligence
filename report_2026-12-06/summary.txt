@@ -1,0 +1,1 @@
+Changes between books_2026-12-05.csv and books_2026-12-06.csv: 45 price drops, 18 price increases, 20 new products, 30 removed products.

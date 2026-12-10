@@ -1,0 +1,28 @@
+PROJECT 2 – DATA ANALYSIS KEY TAKEAWAYS
+
+1. Price Distribution:
+Book prices range from £10.00 to £59.99, showing a wide spread across the dataset.
+
+2. Average Price by Rating:
+Average book prices are relatively similar across all five star ratings, ranging approximately from £32 to £35. Rating 1 has the highest average price in the chart.
+
+3. Stock Availability:
+100% of the cleaned books are in stock, with no out-of-stock books in the dataset.
+
+4. Top 10 Expensive Books:
+The top 10 most expensive books are priced close to £60, with the highest price reaching £59.99.
+
+
+PROJECT 3 – CHART KEY TAKEAWAYS
+
+1. Product Price Trend:
+The price of "Don't Be a Jerk" decreased by 31.1% during the tracking period.
+
+2. Price Index by Website:
+The price index shows changes in book, laptop, and tablet prices over time.
+
+3. Biggest Price Changes:
+The chart highlights products with the biggest price drops and price increases.
+
+4. Daily Price Changes:
+Books show more daily price changes compared to laptops and tablets.

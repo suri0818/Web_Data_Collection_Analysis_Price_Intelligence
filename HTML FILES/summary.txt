@@ -1,0 +1,4 @@
+Summary for 2026-11-18 to 2026-12-10 (23 days).
+books: 999 products tracked, average price 35.07. 90 products fell by 10% or more and 41 rose by 10% or more. 49 new and 0 removed products. Biggest drop: Don't Be a Jerk: And Other Practical Advice from Dogen, Japan's Greatest Zen Master fell 31.1% from 55.07 to 37.97.
+laptops: 52 products tracked, average price 859.43. 5 products fell by 10% or more and 2 rose by 10% or more. 2 new and 0 removed products. Biggest drop: Lenovo IdeaPad... fell 27.6% from 1674.11 to 1212.16.
+tablets: 19 products tracked, average price 229.73. 1 products fell by 10% or more and 0 rose by 10% or more. 0 new and 0 removed products. Biggest drop: iPad Mini Reti... fell 27.9% from 745.86 to 537.99.

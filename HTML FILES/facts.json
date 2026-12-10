@@ -1,0 +1,56 @@
+{
+  "period_start": "2026-11-18",
+  "period_end": "2026-12-10",
+  "days": 23,
+  "threshold": 10,
+  "sources": {
+    "books": {
+      "period_start": "2026-11-18",
+      "period_end": "2026-12-01",
+      "products": 999,
+      "average_price": 35.07,
+      "price_drops": 90,
+      "price_rises": 41,
+      "new_products": 49,
+      "removed_products": 0,
+      "biggest_drop": {
+        "product": "Don't Be a Jerk: And Other Practical Advice from Dogen, Japan's Greatest Zen Master",
+        "change_pct": -31.1,
+        "old_price": 55.07,
+        "new_price": 37.97
+      }
+    },
+    "laptops": {
+      "period_start": "2026-11-27",
+      "period_end": "2026-12-10",
+      "products": 52,
+      "average_price": 859.43,
+      "price_drops": 5,
+      "price_rises": 2,
+      "new_products": 2,
+      "removed_products": 0,
+      "biggest_drop": {
+        "product": "Lenovo IdeaPad...",
+        "change_pct": -27.6,
+        "old_price": 1674.11,
+        "new_price": 1212.16
+      }
+    },
+    "tablets": {
+      "period_start": "2026-11-27",
+      "period_end": "2026-12-10",
+      "products": 19,
+      "average_price": 229.73,
+      "price_drops": 1,
+      "price_rises": 0,
+      "new_products": 0,
+      "removed_products": 0,
+      "biggest_drop": {
+        "product": "iPad Mini Reti...",
+        "change_pct": -27.9,
+        "old_price": 745.86,
+        "new_price": 537.99
+      }
+    }
+  }
+}
